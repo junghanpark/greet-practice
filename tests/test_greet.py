@@ -1,4 +1,4 @@
-from greet import greet
+from greet import farewell, greet
 
 
 def test_greet_basic():
@@ -7,3 +7,7 @@ def test_greet_basic():
 
 def test_greet_empty_name():
     assert greet("") == "Hello, !"
+
+
+def test_farewell_basic():
+    assert farewell("World") == "Goodbye, World!"
